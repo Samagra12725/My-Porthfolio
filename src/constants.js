@@ -124,7 +124,7 @@ export const education = [
     img: rrgiLogo,
     school: "RR Group Of Institutions",
     date: "Aug 2022 - July 2026",
-    grade: "7.4 CGPA",
+    grade: "7.6 CGPA",
     desc: "I am persuing Bachelor Of Technology (BTech) in Computer Science Engineering from AKTU University, Lucknow. During my time at AKTU, I gained a strong foundation in programming, software development, and computer science principles. I have studied courses such as Data Structures, Algorithms, Object-Oriented Programming, Database Management Systems, Web Development, and Software Engineering. I actively participated in various workshops and technical events, which enhanced my skills and knowledge. ",
     degree: "Bachelor of Technology - CSE(AIML)",
   },
